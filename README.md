@@ -5,6 +5,7 @@ Upload the contents of this folder to the GitHub Pages published directory.
 - `/` → `index.html`
 - `/privacy/` → `privacy/index.html`
 - `/contact/` → `contact/index.html`
+- `/faq/` → `faq/index.html`
 
 Privacy policy text is copied without edits from `../publication/privacy-translations/source-ko.txt` and the seven `privacy-*.txt` translations (updated 2026-10-24). Existing language selection is shared via localStorage. Default language is English.
 
@@ -22,3 +23,13 @@ Verification on 2026-10-24: all eight embedded and rendered policies exactly mat
 The home page now includes an official download section with direct [App Store](https://apps.apple.com/app/humandrive/id6826988562) and [Google Play](https://play.google.com/store/apps/details?id=com.winterbirds.humandrive) links. The hero button and desktop navigation point to #download. Download copy follows the existing eight-language selector; store links also work without JavaScript. Narrow screens stack the two store buttons, and navigation links are hidden below 1001px to keep the language selector accessible.
 
 Verification: both store URLs returned HTTP 200. All three pages passed inline JavaScript syntax checks, and all 39 home-page translation bindings resolved in all eight languages. Browser checks covered the header and download section at 320, 768, 1024 and 1280px in each language (32 combinations, no horizontal overflow); Korean desktop and 375px mobile layouts and hero-to-download navigation were visually checked. No browser console errors were observed. Local files only; no commit, push or deployment.
+
+## FAQ — 2026-11-23
+
+The FAQ lives at /faq/ (faq/index.html). Its eight questions follow the same order and wording as the app, across all eight supported languages. The first answer starts open; each native details/summary row opens independently, supports keyboard activation, and keeps its open state when changing languages. The page contains all eight English pairs in its initial HTML, so the default content and accordion also work without JavaScript. There is no getting-started guide.
+
+Content source: ../HardDrive For Humans/docs/localization/FAQ_CONTENT_DRAFT.md. The embedded FAQ_DATA and page title/description were checked against the corresponding faq* keys in ../HardDrive For Humans/harddrive_for_humans/lib/l10n/app_*.arb. Keep the same eight-question order, all answers, and the static English fallback in sync when updating content. Questions and answers are assigned with textContent.
+
+Home has a FAQ introduction and link. All existing page headers and footers also link to FAQ. Entry links carry the selected language in ?lang=; FAQ accepts it before the shared humandrive_lang localStorage value, falling back to English. It supports the site's existing zh/zh-CN and pt aliases and keeps working when localStorage is unavailable. Language changes preserve the accordion state and update the title and description.
+
+Verification: all four pages passed inline JavaScript syntax checks. All 64 pairs exactly matched both the FAQ document and app ARB; actual rendering logic was executed for all languages, including blocked storage, URL priority, saved language, aliases and unknown-language fallback. Local FAQ direct access and 40 internal link requests returned HTTP 200. Browser checks covered FAQ at 320/768/1024/1280px × eight languages (32 combinations, all answers open) and the new home entry/header at 320/1280px × eight languages (16 combinations), with no overflow. Enter/Space activation, independent toggling, state preservation during language changes, home/FAQ navigation and privacy/contact-to-FAQ language continuity passed. Korean desktop and 375px mobile screenshots were inspected; no browser console errors were observed. Existing policy and contact text remained byte-identical. Local files only; no commit, push or deployment.
