@@ -7,7 +7,7 @@ Upload the contents of this folder to the GitHub Pages published directory.
 - `/contact/` → `contact/index.html`
 - `/faq/` → `faq/index.html`
 
-Privacy policy text is copied without edits from `../publication/privacy-translations/source-ko.txt` and the seven `privacy-*.txt` translations (updated 2026-10-24). Existing language selection is shared via localStorage. Default language is English.
+Privacy policy text is copied without edits from `../HardDrive For Humans/개인정보 처리방침.txt` (Korean) and the seven `../HardDrive For Humans/docs/privacy/translations/privacy-*.txt` translations (updated 2026-11-27). Existing language selection is shared via localStorage. Default language is English.
 
 
 ## Structure and privacy policy
@@ -49,3 +49,7 @@ User-provided Google tag GTM-T9LZBT5W is installed once immediately after <head>
 The approved brand slogan is “A Home for Everyday Memories.” Home uses the approved localized slogan as its single headline and browser title. The static English headline/title match the default language; line wrapping follows viewport width, without forced two-part copy. Translations and decision source: ../HardDrive For Humans/docs/design/DESIGN.md, brand slogan entry dated 2026-11-27. No commit, push or deployment by the agent.
 
 Slogan verification: all eight localized titles and browser titles were checked at 320px and 1280px (16 combinations). A long German word initially expanded the mobile grid; min-width and wrapping/hyphenation were corrected and all 16 combinations passed the final heading overflow checks. English desktop layout inspected. Inline JavaScript syntax and translation binding checks passed.
+
+## Privacy source update — 2026-11-27
+
+Replaced only POLICY_TEXT in privacy/index.html from the eight user-designated source files, including their effective dates and original line breaks. Language mapping: ko → root 개인정보 처리방침.txt; en/ja/es/fr/de → privacy-<language>.txt; zh-Hans → privacy-zh-hans.txt; pt-BR → privacy-pt-br.txt under docs/privacy/translations. Source text and website presentation/Google tag/language behavior were preserved. Inline JavaScript syntax passed; one-time import integrity checked all eight source strings. No policy-text regression tests, legal edits, commit, push or deployment.
