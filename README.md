@@ -43,3 +43,9 @@ Commit 9971b55 contains only sitemap.xml and robots.txt. Push failed because the
 ## Google tag — 2026-11-27
 
 User-provided Google tag GTM-T9LZBT5W is installed once immediately after <head> in all four HTML pages. The snippet follows the current Google installation example: async gtm.js plus dataLayer/gtag initialization. No config command, second tag or noscript block was added. Source: https://developers.google.com/tag-platform/gtagjs (checked 2026-11-27). All inline scripts passed syntax checks; initialization and unchanged surrounding content were verified. No external container execution or GA4 collection verification was performed. After user commit/push and deployment, verify the tag and Analytics destination with Google Tag Assistant and GA4 Realtime. This change does not add a consent banner or change privacy text. No commit/push/deployment was performed by the agent.
+
+## Brand slogan — 2026-11-27
+
+The approved brand slogan is “A Home for Everyday Memories.” Home uses the approved localized slogan as its single headline and browser title. The static English headline/title match the default language; line wrapping follows viewport width, without forced two-part copy. Translations and decision source: ../HardDrive For Humans/docs/design/DESIGN.md, brand slogan entry dated 2026-11-27. No commit, push or deployment by the agent.
+
+Slogan verification: all eight localized titles and browser titles were checked at 320px and 1280px (16 combinations). A long German word initially expanded the mobile grid; min-width and wrapping/hyphenation were corrected and all 16 combinations passed the final heading overflow checks. English desktop layout inspected. Inline JavaScript syntax and translation binding checks passed.
