@@ -14,7 +14,7 @@ Privacy policy text is copied without edits from `../HardDrive For Humans/개인
 
 Local implementation only; no commit, push or production deployment. The existing GitHub Pages/CNAME publishing model is unchanged. This section supersedes the older download flow and home slogan headline below; the older entries are retained as history.
 
-- Mobile order: app purpose, short everyday examples, completely free / no ads / no in-app purchases, official store badges, then a real app screen. Desktop places the screen beside the copy.
+- Mobile order: app purpose, short everyday examples, completely free / no ads, official store badges, then a real app screen. Desktop places the screen beside the copy.
 - The hero and closing badges link directly to the supplied stores. Official English artwork is reused byte-for-byte; localized accessible link names are provided in all eight languages. Provenance: `assets/badges/README.md`.
 - A vertical, non-sliding example connects writing the spare-key note, reading its saved detail, and finding it with a keyword. Three distinct real device captures per language live in `assets/screenshots/`. No simulated UI, AI imagery or semantic-search claims are used.
 - Repeated abstract sections and the large privacy banner are replaced by the example, three concise features, a closing install section and a short local-storage/optional-backup note. FAQ, policy and contact remain in the footer.

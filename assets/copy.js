@@ -2,7 +2,7 @@ const SITE_COPY = {
   "ko": {
     "title": "사소한 정보,\n빠르게 저장하고 다시 찾으세요.",
     "description": "물건을 둔 곳부터 빌려준 물건까지. 잊기 쉬운 정보를 기록하고, 기억나는 단어로 찾아보세요.",
-    "free": "완전 무료 · 광고 없음 · 인앱결제 없음",
+    "free": "완전 무료 · 광고 없음",
     "situation": "여분 열쇠, 어디 뒀더라?",
     "saveTitle": "생각났을 때 한 줄로",
     "savedTitle": "저장해 두면",
@@ -34,7 +34,7 @@ const SITE_COPY = {
   "en": {
     "title": "Small details.\nSave quickly. Find them again.",
     "description": "Where you put things. What you lent a friend. Save everyday details and search with a word you remember.",
-    "free": "Completely free · No ads · No in-app purchases",
+    "free": "Completely free · No ads",
     "situation": "Where did I put the spare key?",
     "saveTitle": "Write it down in a moment",
     "savedTitle": "Keep it for later",
@@ -66,7 +66,7 @@ const SITE_COPY = {
   "de": {
     "title": "Kleine Alltagsdetails.\nSchnell notieren. Wiederfinden.",
     "description": "Wo du etwas aufbewahrst oder was du verliehen hast. Notiere es und suche mit einem Wort, an das du dich erinnerst.",
-    "free": "Komplett kostenlos · Ohne Werbung · Keine In-App-Käufe",
+    "free": "Komplett kostenlos · Ohne Werbung",
     "situation": "Wo liegt der Ersatzschlüssel?",
     "saveTitle": "Mit einem Satz festhalten",
     "savedTitle": "Für später aufbewahren",
@@ -98,7 +98,7 @@ const SITE_COPY = {
   "es": {
     "title": "Pequeños detalles.\nGuárdalos. Encuéntralos.",
     "description": "Dónde dejaste algo o qué prestaste. Anota esos detalles fáciles de olvidar y búscalos con una palabra que recuerdes.",
-    "free": "Totalmente gratis · Sin anuncios · Sin compras en la app",
+    "free": "Totalmente gratis · Sin anuncios",
     "situation": "¿Dónde dejé la llave de repuesto?",
     "saveTitle": "Anótalo en una frase",
     "savedTitle": "Guárdalo para después",
@@ -130,7 +130,7 @@ const SITE_COPY = {
   "ja": {
     "title": "小さな情報を、\nすぐに記録。また見つかる。",
     "description": "物の置き場所から貸したものまで。忘れがちな情報を記録して、覚えている言葉で探せるメモアプリです。",
-    "free": "完全無料 · 広告なし · アプリ内課金なし",
+    "free": "完全無料 · 広告なし",
     "situation": "予備の鍵、どこに置いたっけ？",
     "saveTitle": "思いついたときに、一文で",
     "savedTitle": "保存しておけば",
@@ -162,7 +162,7 @@ const SITE_COPY = {
   "zh-Hans": {
     "title": "生活小事，\n随手记录，随时找回。",
     "description": "从物品的存放位置到借给朋友的东西。用这款手机备忘录记下容易忘记的信息，再用记得的词语搜索。",
-    "free": "完全免费 · 无广告 · 无应用内购买",
+    "free": "完全免费 · 无广告",
     "situation": "备用钥匙放哪儿了？",
     "saveTitle": "想起来时，随手记一句",
     "savedTitle": "保存下来",
@@ -194,7 +194,7 @@ const SITE_COPY = {
   "pt-BR": {
     "title": "Pequenos detalhes.\nAnote. Encontre de novo.",
     "description": "Onde você guardou algo ou o que emprestou. Anote e busque com uma palavra de que você lembra.",
-    "free": "Totalmente grátis · Sem anúncios · Sem compras no app",
+    "free": "Totalmente grátis · Sem anúncios",
     "situation": "Onde guardei a chave reserva?",
     "saveTitle": "Registre em uma frase",
     "savedTitle": "Guarde para depois",
@@ -226,7 +226,7 @@ const SITE_COPY = {
   "fr": {
     "title": "Les petits détails.\nNotez-les. Retrouvez-les.",
     "description": "Un objet rangé ou prêté. Notez ces détails faciles à oublier et retrouvez-les avec un mot dont vous vous souvenez.",
-    "free": "Entièrement gratuit · Sans publicité · Sans achats intégrés",
+    "free": "Entièrement gratuit · Sans publicité",
     "situation": "Où ai-je rangé le double des clés ?",
     "saveTitle": "Notez-le en une phrase",
     "savedTitle": "Gardez-le pour plus tard",
